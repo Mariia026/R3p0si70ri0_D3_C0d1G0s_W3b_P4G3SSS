@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+	xmlns:xlink="http://www.w3.org/1999/xlink"
+	x="0%" y="0%"
+	width="100%" height="100%"
+	viewBox="0 0 24.0 24.0"
+	enable-background="new 0 0 24.0 24.0"
+	xml:space="preserve">
+	<path
+		fill="#FFFFFF"
+		stroke="#FFFFFF"
+		fill-opacity="1.000"
+		stroke-opacity="1.000"
+		fill-rule="nonzero"
+		stroke-width="0.936"
+		stroke-linejoin="miter"
+		stroke-linecap="square"
+		d="M12.71,1.78C15.35,1.78,17.48,4.04,17.48,6.82C17.48,9.60,15.35,11.86,12.71,11.86C10.08,11.86,7.95,9.60,7.95,6.82C7.95,4.04,10.08,1.78,12.71,1.78z"/>
+	<path
+		fill="#563985"
+		stroke="#563985"
+		fill-opacity="1.000"
+		stroke-opacity="1.000"
+		fill-rule="nonzero"
+		stroke-width="0.936"
+		stroke-linejoin="miter"
+		stroke-linecap="square"
+		d="M12.72,2.62C14.92,2.62,16.71,4.50,16.71,6.82C16.71,9.14,14.92,11.02,12.72,11.02C10.51,11.02,8.73,9.14,8.73,6.82C8.73,4.50,10.51,2.62,12.72,2.62z"/>
+	<path
+		fill="#FFFFFF"
+		stroke="#FFFFFF"
+		fill-opacity="1.000"
+		stroke-opacity="1.000"
+		fill-rule="nonzero"
+		stroke-width="0.936"
+		stroke-linejoin="miter"
+		stroke-linecap="square"
+		d="M14.57,12.92Q12.78,16.01,10.82,12.92C5.03,12.54,4.05,16.89,4.88,21.33L20.63,21.30C20.83,15.48,18.88,12.65,14.57,12.92z"/>
+	<path
+		fill="#563985"
+		stroke="#563985"
+		fill-opacity="1.000"
+		stroke-opacity="1.000"
+		fill-rule="nonzero"
+		stroke-width="0.936"
+		stroke-linejoin="miter"
+		stroke-linecap="square"
+		d="M15.01,13.74Q12.78,16.85,10.40,13.74C5.52,13.59,5.02,17.27,5.52,20.49L19.87,20.49C19.87,17.27,19.21,13.59,15.01,13.74z"/>
+</svg>
